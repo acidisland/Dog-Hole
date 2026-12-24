@@ -1,0 +1,37 @@
+# Dog Hole sound map (v1.0.7): <Breed> <Voice> <playback root MIDI note> <file>
+# One recording per breed + voice. The root is the key that plays the file at its original speed;
+# it is set so the sound the user picked as most natural lands on MPC C4 (MIDI 72). Made by tools/curate.py; v1.0.8 swaps in new Hound Howl and Bay (tools/cut.py), a cleaned Shepherd Bark and drops the old Puppy Yip; v1.0.9 adds Puppy Bark, Woof and Yip (tools/cut_puppy2.py).
+Husky Howl 72.45 Samples/husky_howl_03.wav
+Husky Growl 77.56 Samples/husky_growl_01.wav
+Beagle Howl 68.43 Samples/beagle_howl_01.wav
+Hound Howl 68.20 Samples/hound_howl_01.wav
+Hound Bay 75.50 Samples/hound_bay_01.wav
+Hound Bark 72.97 Samples/hound_bark_01.wav
+Malamute Bark 71.06 Samples/malamute_bark_03.wav
+Shepherd Bark 72.68 Samples/shepherd_bark_04.wav
+Shepherd Woof 68.87 Samples/shepherd_woof_03.wav
+Malinois Bark 81.47 Samples/malinois_bark_01.wav
+Malinois Whine 73.72 Samples/malinois_whine_01.wav
+Collie Howl 74.06 Samples/collie_howl_03.wav
+Collie Bark 71.65 Samples/collie_bark_04.wav
+Chihuahua Bark 73.25 Samples/chihuahua_bark_03.wav
+Chihuahua Whine 75.96 Samples/chihuahua_whine_02.wav
+Chihuahua Yip 71.40 Samples/chihuahua_yip_04.wav
+Chihuahua Growl 72.00 Samples/chihuahua_growl_01.wav
+Pomeranian Bark 72.67 Samples/pomeranian_bark_01.wav
+Terrier Bark 79.96 Samples/terrier_bark_04.wav
+Terrier Whine 72.01 Samples/terrier_whine_05.wav
+Terrier Yip 73.06 Samples/terrier_yip_04.wav
+Bulldog Growl 72.00 Samples/bulldog_growl_01.wav
+Bulldog Snort 72.00 Samples/bulldog_snort_01.wav
+Puppy Whine 72.70 Samples/puppy_whine_03.wav
+Puppy Bark 72.00 Samples/puppy_bark_01.wav
+Puppy Woof 72.00 Samples/puppy_woof_01.wav
+Puppy Yip 68.40 Samples/puppy_yip_01.wav
+Puppy Squeal 70.02 Samples/puppy_squeal_05.wav
+Kangal Bark 66.83 Samples/kangal_bark_01.wav
+Kangal Growl 72.00 Samples/kangal_growl_02.wav
+Mutt Bark 79.23 Samples/mutt_bark_03.wav
+Mutt Whine 70.99 Samples/mutt_whine_04.wav
+Mutt Woof 73.09 Samples/mutt_woof_02.wav
+Mutt Pant 72.00 Samples/mutt_pant_01.wav

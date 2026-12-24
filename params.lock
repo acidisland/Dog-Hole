@@ -1,0 +1,16 @@
+# Dog Hole parameter lock - uid AHwr. NEVER reorder, rename or remove. Append new ids at the end only.
+# Re-locked 2026-11-30 for the simplified sample player (nothing had shipped before this).
+0 volume
+1 breed
+2 voice
+3 size
+4 mode
+5 loopstart
+6 loopend
+7 attack
+8 decay
+9 sustain
+10 release
+11 mouth
+12 splat
+13 preset

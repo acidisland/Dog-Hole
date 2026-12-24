@@ -1,0 +1,17 @@
+{
+  "name": "Dog Hole",
+  "manufacturer": "Acid-Island",
+  "version": "1.0.9",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "AHwr",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/dog-hole-arm32.so",
+  "file64": "VST/dog-hole-arm64.so",
+  "description": "Dog Hole: a pitched dog-sample player. 14 breeds x 10 dog sounds, playable across the keyboard, with looping (including ping-pong), a volume envelope and a talking dog on screen.",
+  "author": "Acid-Island",
+  "url": "",
+  "license": "MIT"
+}

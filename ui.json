@@ -1,0 +1,28 @@
+{
+  "kit": { "theme": "lime", "accent": "ffd9f02c" },
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "GOOD BOY",
+      "controls": [
+        { "param": "Breed",      "widget": "knob", "overlay": "menu" },
+        { "param": "Play Mode",  "widget": "switch" },
+        { "param": "Attack",     "widget": "fader" },
+        { "param": "Volume",     "widget": "fader" },
+        { "param": "Voice",      "widget": "knob", "overlay": "menu" },
+        { "param": "Loop Start", "widget": "knob" },
+        { "param": "Decay",      "widget": "fader" },
+        "empty",
+        { "param": "Size",       "widget": "knob", "polarity": "bipolar" },
+        { "param": "Loop End",   "widget": "knob" },
+        { "param": "Sustain",    "widget": "fader" },
+        "empty",
+        "empty",
+        "empty",
+        { "param": "Release",    "widget": "fader" },
+        "empty"
+      ]
+    }
+  ],
+  "style": { "background": "ff1b1a1e", "text": "fff7f3ea", "muted": "ffbdb6c8" }
+}
