@@ -1,0 +1,31 @@
+# Build a DRAFT release (tag v<version>) with mpc-vst-plugins' shared workflow: Actions -> "Release (draft)" -> Run
+# workflow. It builds the SDK project in this repo for both MPC CPUs with the pinned MPC Plugin SDK 1.2 and attaches
+# the zips to a draft release. Install the draft's zip on a device if you want to test it, then publish the draft.
+# Dog Hole by Acid-Island (MIT).
+name: Release (draft)
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version, e.g. 1.0.9 (must match plugin.json)
+        required: true
+      dry_run:
+        description: Build only (zips as run artifacts), no draft release
+        type: boolean
+        default: false
+
+jobs:
+  vst:
+    uses: open-mpc/mpc-vst-plugins/.github/workflows/vst-release.yml@8e937fc4352c75baac3f7a5b43a66493ac3408d2
+    permissions:
+      contents: write
+    with:
+      tag: v${{ inputs.version }}
+      version: ${{ inputs.version }}
+      tools_ref: 8e937fc4352c75baac3f7a5b43a66493ac3408d2
+      sdk_project: .
+      plugin_id: dog-hole
+      license: MIT
+      about: "Dog Hole: a pitched dog-sample instrument. 14 breeds, 10 dog sounds, looping, envelope and a talking dog on screen."
+      dry_run: ${{ inputs.dry_run }}
